@@ -1,0 +1,20 @@
+{
+    "name": "Pixygon.Crafting",
+    "rootNamespace": "",
+    "references": [
+        "Pixygon.InventorySystem",
+        "Pixygon.ID",
+        "Pixygon.Micro",
+        "Unity.TextMeshPro",
+        "Pixygon.Skills"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}
